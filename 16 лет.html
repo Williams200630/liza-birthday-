@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Салют и поздравление для Лизы</title>
+<style>
+body { background: #111; margin:0; overflow-x:hidden;}
+canvas { display:block;}
+#greeting {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  top: 65%;
+  font-size: 2em;
+  color: #f2e950;
+  font-family: sans-serif;
+  font-weight: bold;
+  text-shadow: 2px 4px 12px #fff, 0 0 10px #fc52a4;
+  letter-spacing: 4px;
+  z-index: 3;
+}
+#collage {
+  width: 100%;
+  padding-top: 130px;
+  background: #222;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+}
+.photo {
+  margin: 22px;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 0 22px #fff3,0 0 5px #ff6299;
+  background: #224;
+  width: 320px; height: 360px;
+  object-fit: cover;
+}
+#collageTitle {
+  font-size: 2.3em;
+  color: #fffbe9;
+  font-family: 'Arial Black', Arial, sans-serif;
+  text-align: center;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 12px #fc52a4;
+}
+</style>
+</head>
+<body>
+<!-- МУЗЫКАЛЬНЫЙ БЛОК НАВЕРХУ -->
+<div id="musicblock" style="width:100%;text-align:center;position:relative;z-index:100; margin-top:22px;">
+  <div style="font-size:1.6em;color:#ffeaf4;padding-bottom:7px;letter-spacing:2px;">
+    <span style="background:#ff2172b0;border-radius:14px;padding:5px 32px;">Включи музыку 🎵</span>
+  </div>
+  <audio controls style="margin:17px 0 0 0;">
+    <source src="Andrejj_Gubin_-_Liza_48203306.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+  <div style="font-size:1.2em;color:#ffeaf4;margin-bottom:4px;">
+    Лиза – Андрей Губин
+  </div>
+</div>
+
+<canvas id="fireworks"></canvas>
+<div id="greeting">С Днём рождения, Лиза! Пусть всё будет на высоте! 🎉</div>
+
+<div id="collage" style="display:none;">
+  <div id="collageTitle">Твои яркие воспоминания!</div>
+  <!-- картинки вставляй своими файлами! -->
+  <img class="photo" src="photo_2025-11-09_19-49-05.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-07.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-12.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-14.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-15.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-16.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-17.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-18.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-20.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-21.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-22.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-24.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-25.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-27.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-29.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-30.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-31.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-35.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-34.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-32.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-36.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-37.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-39.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-40.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-41.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-42.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-44.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-45.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-46.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-48.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-49.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-50.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-52.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-53.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-54.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-55.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-56.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-57.jpg">
+  <img class="photo" src="photo_2025-11-09_19-49-58.jpg">
+  <img class="photo" src="photo_2025-11-09_19-50-00.jpg">
+  <img class="photo" src="photo_2025-11-09_19-50-01.jpg">
+  <img class="photo" src="photo_2025-11-09_19-50-03.jpg">
+  <img class="photo" src="photo_2025-11-09_19-50-04.jpg">
+  <img class="photo" src="photo_2025-11-09_19-50-05.jpg">
+  <img class="photo" src="photo_2025-11-09_19-50-06.jpg">
+  <img class="photo" src="photo_2025-11-09_19-50-08.jpg">
+<div id="collageText" style="
+  opacity: 1;
+  width:100%;
+  max-height: 700px;
+  overflow-y: auto;
+  font-size:2em;
+  color:#fffbe9;
+  font-family:'Arial Black',Arial,sans-serif;
+  text-align:center;
+  margin-top:35px;
+  margin-bottom:55px;
+  text-shadow:2px 2px 14px #fc52a4;
+">
+Лиза, с днём рождения! Желаю самого банального, но при этом самого нужного — это счастья, здоровья, любви, денег побольше.<br>
+Пусть в жизни у тебя будет всё заебись, и гандоны на пути не попадались, но чтобы Александр не был тормозом.<br>
+Пусть я редко это и говорю, я и правда люблю и ценю тебя.<br>
+Ты — ебать как песни ЛСП, как зеленый чай, как ахуенные разговоры на ночёвке, ты ебать самая лучшая.<br>
+С днём рожденья, любимка!<br>
+</div>
+<script>
+const canvas = document.getElementById('fireworks');
+const ctx = canvas.getContext('2d');
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+class Firework {
+  constructor() {
+    this.x = Math.random() * canvas.width;
+    this.y = canvas.height * (0.5 + 0.4*Math.random());
+    this.color = `hsl(${Math.floor(Math.random()*360)},90%,60%)`;
+    this.particles = [];
+    for(let i=0;i<80;i++){
+      const angle = (2*Math.PI*i)/80;
+      const speed = 2+Math.random()*2;
+      this.particles.push({
+        x:this.x, y:this.y,
+        vx:Math.cos(angle)*speed,
+        vy:Math.sin(angle)*speed,
+        alpha:1
+      });
+    }
+  }
+  update() {
+    this.particles.forEach(p => {
+      p.x += p.vx;
+      p.y += p.vy;
+      p.vy += 0.025;
+      p.alpha -= 0.012;
+    });
+    this.particles = this.particles.filter(p=>p.alpha>0);
+  }
+  draw(ctx) {
+    this.particles.forEach(p=>{
+      ctx.globalAlpha = p.alpha;
+      ctx.beginPath();
+      ctx.arc(p.x,p.y,3,0,2*Math.PI);
+      ctx.fillStyle = this.color;
+      ctx.fill();
+    });
+    ctx.globalAlpha = 1.0;
+  }
+}
+
+let planeX = -240;
+let t=0, rounds=0, complete=false;
+
+function drawPlaneWithBanner(ctx) {
+  let y = canvas.height/4;
+  let bannerLength = 350;
+  ctx.save();
+  ctx.translate(planeX, y);
+
+  ctx.fillStyle = "#9ed0f7";
+  ctx.fillRect(0, -12, 60, 24);
+  ctx.beginPath();
+  ctx.moveTo(60,0); ctx.lineTo(70,-5); ctx.lineTo(60,6); ctx.closePath(); ctx.fill();
+  ctx.beginPath(); ctx.arc(5,0,12,Math.PI/2,-Math.PI/2,true); ctx.fillStyle="#fff"; ctx.fill();
+  ctx.fillStyle="#3d5eb7"; ctx.fillRect(18,-20,25,40);
+
+  ctx.strokeStyle="#fff"; ctx.lineWidth=3;
+  ctx.beginPath(); ctx.moveTo(-8,0); ctx.lineTo(-50,0); ctx.stroke();
+
+  ctx.fillStyle = "#fffed6"; ctx.strokeStyle="#c1b867"; ctx.lineWidth=2;
+  ctx.beginPath();
+  ctx.moveTo(-50, -30); ctx.lineTo(-50, 30);
+  ctx.lineTo(-50-bannerLength, 30);
+  ctx.lineTo(-50-bannerLength, -30); ctx.closePath();
+  ctx.fill(); ctx.stroke();
+
+  ctx.font = "bold 52px Arial";
+  ctx.fillStyle = "#ff2172"; ctx.textBaseline = "middle";
+  ctx.shadowColor = "#fcf300"; ctx.shadowBlur = 24;
+  ctx.fillText("16 лет, Лиза!", -50-bannerLength+30, 0);
+
+  ctx.restore();
+}
+
+let fireworks = [];
+function smoothScrollToBottom(duration = 6000) {
+  const start = window.scrollY || window.pageYOffset;
+  const end = document.body.scrollHeight - window.innerHeight;
+  const startTime = performance.now();
+  function scrollStep(now) {
+    const progress = Math.min((now - startTime) / duration, 1);
+    const y = start + (end - start) * progress;
+    window.scrollTo(0, y);
+    if (progress < 1) requestAnimationFrame(scrollStep);
+  }
+  requestAnimationFrame(scrollStep);
+}
+
+function animate() {
+  t++;
+  if (complete) return;
+  ctx.fillStyle = "rgba(17,17,30,0.21)";
+  ctx.fillRect(0,0,canvas.width,canvas.height);
+
+  if (t%40==0) fireworks.push(new Firework());
+  fireworks.forEach(fw=>{fw.update(); fw.draw(ctx);});
+  fireworks = fireworks.filter(fw=>fw.particles.length);
+
+  planeX += 2.3;
+  if (planeX > canvas.width+400) {
+    planeX = -300;
+    rounds++;
+    if (rounds >=2) {
+      complete = true;
+      setTimeout(()=>{
+        document.getElementById('greeting').style.display="none";
+        document.getElementById('collage').style.display="flex";
+        smoothScrollToBottom(10000);
+        setTimeout(()=>{
+          document.getElementById('collageText').style.opacity = 1;
+        }, 3000);
+      },900);
+      return;
+    }
+  }
+  drawPlaneWithBanner(ctx);
+  requestAnimationFrame(animate);
+}
+animate();
+window.addEventListener("resize", ()=>{
+  canvas.width=window.innerWidth;canvas.height=window.innerHeight;
+});
+</script>
+</body>
+</html>
